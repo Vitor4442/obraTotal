@@ -7,6 +7,7 @@ class ObrasController < ApplicationController
   end
 
   def show
+    @andares = @obra.andares.active.ordered
   end
 
   def new
