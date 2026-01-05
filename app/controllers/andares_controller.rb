@@ -12,7 +12,7 @@ class AndaresController < ApplicationController
     @andar.created_at = Time.current
 
     if @andar.save
-      redirect_to @obra, notice: "Andar cadastrado com sucesso!"
+      redirect_to obra_path(@obra), notice: "Andar cadastrado com sucesso!"
     else
       render :new, status: :unprocessable_entity
     end
