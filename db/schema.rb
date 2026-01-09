@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_01_04_024845) do
+ActiveRecord::Schema[8.1].define(version: 2026_01_09_024405) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
 
@@ -20,7 +20,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_01_04_024845) do
     t.datetime "deleted_at"
     t.integer "deleted_by_id"
     t.text "descricao"
-    t.string "numero"
+    t.integer "numero"
     t.bigint "obra_id", null: false
     t.datetime "updated_at", null: false
     t.integer "updated_by_id"

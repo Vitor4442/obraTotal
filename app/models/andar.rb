@@ -1,5 +1,5 @@
 class Andar < ApplicationRecord
-  self.table_name = "andars" # <--- ADICIONE ISSO
+  self.table_name = "andars" 
   
   belongs_to :obra
 
